@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>最低賃金チェック｜月給・日給も時給に直して比べる（2026年度・都道府県別）</title>
+<meta name="description" content="都道府県と給料を入れるだけで、時給に直して最低賃金と比べる無料ツール。月給・日給の人も、厚生労働省の方法で時給に直します。2026年度（令和8年度）の改定額と都道府県ごとの発効日に対応。">
+<link rel="canonical" href="https://4583342.github.io/saichin/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="従業員の味方">
+<meta property="og:title" content="最低賃金チェック｜月給・日給も時給に直して比べる（2026年度・都道府県別）">
+<meta property="og:description" content="都道府県と給料を入れるだけで、時給に直して最低賃金と比べる無料ツール。月給・日給の人も、厚生労働省の方法で時給に直します。2026年度（令和8年度）の改定額と都道府県ごとの発効日に対応。">
+<meta property="og:url" content="https://4583342.github.io/saichin/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://4583342.github.io/og/saichin.jpg">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="670">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6806583647">
+<meta name="theme-color" content="#165e4f">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"従業員の味方","item":"https://4583342.github.io/"},{"@type":"ListItem","position":2,"name":"最低賃金を下回っていないか確かめる（2026年度）","item":"https://4583342.github.io/saichin/"}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"MobileApplication","name":"従業員の味方（勤怠管理）","description":"職場の時計を撮るだけで出退勤を記録。残業・深夜・休日の時間を自動で集計し、CSVで書き出せます。","operatingSystem":"iOS, Android","applicationCategory":"BusinessApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"installUrl":"https://apps.apple.com/jp/app/id6806583647","sameAs":["https://apps.apple.com/jp/app/id6806583647","https://play.google.com/store/apps/details?id=com.mikata.attendanceapp"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"試用期間中や研修中は、最低賃金より低くてもよいのですか？","acceptedAnswer":{"@type":"Answer","text":"原則として、試用期間中も最低賃金が適用されます。都道府県労働局長の許可を受けた場合に限って、減額できる特例があります。"}},{"@type":"Question","name":"月給制だと、最低賃金は関係ないのですか？","acceptedAnswer":{"@type":"Answer","text":"関係あります。月給を1か月の平均の所定労働時間で割って時給に直し、最低賃金と比べます。最低賃金が上がった月から、月給のままでも下回ることがあるので、発効日のあとの給与明細を確かめましょう。"}},{"@type":"Question","name":"どの都道府県の最低賃金が使われますか？","acceptedAnswer":{"@type":"Answer","text":"働いている事業所がある都道府県の額です。派遣の場合は、派遣先の事業所がある都道府県の額です。"}}]}</script>
+</head>
+<body>
+<header class="site"><div class="wrap"><a class="logo" href="../">従業員の味方</a><nav><a href="../yukyu/">有給の日数計算</a><a href="../zangyo/">残業代の計算</a><a href="../saichin/">最低賃金チェック</a><a href="../kojo/">控除の見方</a><a href="../pawahara/">パワハラの記録</a><a href="../renraku/">時間外の連絡</a></nav></div></header>
+<main><div class="wrap">
+<p class="crumb"><a href="../">従業員の味方</a> › 最低賃金を下回っていないか確かめる（2026年度）</p><h1>最低賃金を下回っていないか確かめる（2026年度）</h1>
+<p class="lead">都道府県と給料を入れると、時給に直して最低賃金と比べます。月給・日給の人も、法律の決まった計算方法で時給に直します。2026年度（令和8年度）の改定額と、都道府県ごとの発効日に対応しています。</p>
+
+<div class="card tool" id="tool">
+  <div class="row">
+    <div><label for="pref">働いている都道府県</label><select id="pref"><option value="0">北海道</option><option value="1">青森県</option><option value="2">岩手県</option><option value="3">宮城県</option><option value="4">秋田県</option><option value="5">山形県</option><option value="6">福島県</option><option value="7">茨城県</option><option value="8">栃木県</option><option value="9">群馬県</option><option value="10">埼玉県</option><option value="11">千葉県</option><option value="12" selected>東京都</option><option value="13">神奈川県</option><option value="14">新潟県</option><option value="15">富山県</option><option value="16">石川県</option><option value="17">福井県</option><option value="18">山梨県</option><option value="19">長野県</option><option value="20">岐阜県</option><option value="21">静岡県</option><option value="22">愛知県</option><option value="23">三重県</option><option value="24">滋賀県</option><option value="25">京都府</option><option value="26">大阪府</option><option value="27">兵庫県</option><option value="28">奈良県</option><option value="29">和歌山県</option><option value="30">鳥取県</option><option value="31">島根県</option><option value="32">岡山県</option><option value="33">広島県</option><option value="34">山口県</option><option value="35">徳島県</option><option value="36">香川県</option><option value="37">愛媛県</option><option value="38">高知県</option><option value="39">福岡県</option><option value="40">佐賀県</option><option value="41">長崎県</option><option value="42">熊本県</option><option value="43">大分県</option><option value="44">宮崎県</option><option value="45">鹿児島県</option><option value="46">沖縄県</option></select></div>
+    <div><label for="day">確かめる日<span class="hint">　この日に有効な額で比べます</span></label><input id="day" type="date"></div>
+  </div>
+  <label for="type">給料の形</label>
+  <select id="type"><option value="h">時給</option><option value="d">日給</option><option value="m">月給</option></select>
+  <div id="hourly">
+    <label for="wage">時給（円）<span class="hint">　残業・深夜・休日の割増を除いた額</span></label><input id="wage" inputmode="numeric" value="1200">
+  </div>
+  <div id="daily" hidden>
+    <div class="row">
+      <div><label for="dpay">日給（円）</label><input id="dpay" inputmode="numeric" value="9000"></div>
+      <div><label for="dhours">1日の所定労働時間（時間）</label><input id="dhours" inputmode="decimal" value="8"></div>
+    </div>
+  </div>
+  <div id="monthly" hidden>
+    <div class="row">
+      <div><label for="mpay">毎月の給料（円）<span class="hint">　基本給＋毎月の手当。残業代・賞与は入れない</span></label><input id="mpay" inputmode="numeric" value="200000"></div>
+      <div><label for="mex">そのうち通勤・家族・精皆勤手当（円）<span class="hint">　比べるときに除きます</span></label><input id="mex" inputmode="numeric" value="10000"></div>
+    </div>
+    <label for="hours">1か月の平均の所定労働時間（時間）<span class="hint">　分からなければ、下の2つから計算します</span></label>
+    <input id="hours" inputmode="decimal" placeholder="例：160">
+    <div class="row">
+      <div><label for="holidays">年間休日（日）</label><input id="holidays" inputmode="numeric" value="120"></div>
+      <div><label for="mdaily">1日の所定労働時間（時間）</label><input id="mdaily" inputmode="decimal" value="8"></div>
+    </div>
+  </div>
+  <button class="go" type="button" id="calc">比べる</button>
+  <div class="result" id="out" aria-live="polite"></div>
+</div>
+<p class="note">入力したことは、このページの中だけで計算し、どこにも送りません。結果は目安です。業種によっては、これより高い「特定最低賃金」が決まっていることがあります。</p>
+
+<h2>時給に直す方法</h2>
+<ul>
+  <li><b>時給の人</b>：時給 ≧ 最低賃金（時間額）か</li>
+  <li><b>日給の人</b>：日給 ÷ 1日の所定労働時間 ≧ 最低賃金か</li>
+  <li><b>月給の人</b>：月給 ÷ 1か月の平均の所定労働時間 ≧ 最低賃金か</li>
+  <li>日給と月給の手当がまざっているときは、それぞれ時給に直して足します。</li>
+</ul>
+<p>比べるときに<b>除く</b>のは、次の賃金です。</p>
+<ul>
+  <li>臨時に払われる賃金（結婚手当など）</li>
+  <li>1か月を超える期間ごとに払われる賃金（賞与など）</li>
+  <li>時間外・休日の労働の賃金、深夜の割増分（残業代など）</li>
+  <li>精皆勤手当・通勤手当・家族手当</li>
+</ul>
+<h3>計算の例</h3>
+<p>東京都で月給20万円（うち通勤手当1万円）、1か月の平均の所定労働時間が160時間なら、（200,000円 − 10,000円）÷ 160時間 ＝ <b>1,187円</b>。2026年10月1日からの東京都の最低賃金1,280円を下回ります。</p>
+
+<h2>2026年度（令和8年度）の最低賃金</h2>
+<p>最低賃金は、パート・アルバイト・学生アルバイトなど、雇われて働くすべての人に適用されます。改定額は、発効日から有効です。それまでは改定前の額です。</p>
+<div class="tbl"><table>
+  <thead><tr><th>都道府県</th><th class="num">改定額</th><th class="num">改定前</th><th class="num">発効日（2026年）</th></tr></thead>
+  <tbody>
+    <tr><td>北海道</td><td class="num">1,131円</td><td class="num">1,075円</td><td class="num">10月1日</td></tr>
+    <tr><td>青森県</td><td class="num">1,090円</td><td class="num">1,029円</td><td class="num">10月29日</td></tr>
+    <tr><td>岩手県</td><td class="num">1,090円</td><td class="num">1,031円</td><td class="num">12月1日</td></tr>
+    <tr><td>宮城県</td><td class="num">1,098円</td><td class="num">1,038円</td><td class="num">10月1日</td></tr>
+    <tr><td>秋田県</td><td class="num">1,090円</td><td class="num">1,031円</td><td class="num">10月14日</td></tr>
+    <tr><td>山形県</td><td class="num">1,092円</td><td class="num">1,032円</td><td class="num">10月30日</td></tr>
+    <tr><td>福島県</td><td class="num">1,094円</td><td class="num">1,033円</td><td class="num">10月16日</td></tr>
+    <tr><td>茨城県</td><td class="num">1,136円</td><td class="num">1,074円</td><td class="num">10月18日</td></tr>
+    <tr><td>栃木県</td><td class="num">1,125円</td><td class="num">1,068円</td><td class="num">10月1日</td></tr>
+    <tr><td>群馬県</td><td class="num">1,120円</td><td class="num">1,063円</td><td class="num">10月3日</td></tr>
+    <tr><td>埼玉県</td><td class="num">1,196円</td><td class="num">1,141円</td><td class="num">10月1日</td></tr>
+    <tr><td>千葉県</td><td class="num">1,195円</td><td class="num">1,140円</td><td class="num">10月1日</td></tr>
+    <tr><td>東京都</td><td class="num">1,280円</td><td class="num">1,226円</td><td class="num">10月1日</td></tr>
+    <tr><td>神奈川県</td><td class="num">1,279円</td><td class="num">1,225円</td><td class="num">10月1日</td></tr>
+    <tr><td>新潟県</td><td class="num">1,108円</td><td class="num">1,050円</td><td class="num">10月1日</td></tr>
+    <tr><td>富山県</td><td class="num">1,119円</td><td class="num">1,062円</td><td class="num">10月1日</td></tr>
+    <tr><td>石川県</td><td class="num">1,113円</td><td class="num">1,054円</td><td class="num">10月3日</td></tr>
+    <tr><td>福井県</td><td class="num">1,112円</td><td class="num">1,053円</td><td class="num">10月4日</td></tr>
+    <tr><td>山梨県</td><td class="num">1,113円</td><td class="num">1,052円</td><td class="num">11月1日</td></tr>
+    <tr><td>長野県</td><td class="num">1,117円</td><td class="num">1,061円</td><td class="num">10月2日</td></tr>
+    <tr><td>岐阜県</td><td class="num">1,121円</td><td class="num">1,065円</td><td class="num">10月1日</td></tr>
+    <tr><td>静岡県</td><td class="num">1,154円</td><td class="num">1,097円</td><td class="num">10月15日</td></tr>
+    <tr><td>愛知県</td><td class="num">1,195円</td><td class="num">1,140円</td><td class="num">10月1日</td></tr>
+    <tr><td>三重県</td><td class="num">1,143円</td><td class="num">1,087円</td><td class="num">10月1日</td></tr>
+    <tr><td>滋賀県</td><td class="num">1,136円</td><td class="num">1,080円</td><td class="num">10月3日</td></tr>
+    <tr><td>京都府</td><td class="num">1,180円</td><td class="num">1,122円</td><td class="num">11月16日</td></tr>
+    <tr><td>大阪府</td><td class="num">1,231円</td><td class="num">1,177円</td><td class="num">10月1日</td></tr>
+    <tr><td>兵庫県</td><td class="num">1,172円</td><td class="num">1,116円</td><td class="num">10月1日</td></tr>
+    <tr><td>奈良県</td><td class="num">1,107円</td><td class="num">1,051円</td><td class="num">10月4日</td></tr>
+    <tr><td>和歌山県</td><td class="num">1,101円</td><td class="num">1,045円</td><td class="num">10月3日</td></tr>
+    <tr><td>鳥取県</td><td class="num">1,090円</td><td class="num">1,030円</td><td class="num">10月3日</td></tr>
+    <tr><td>島根県</td><td class="num">1,092円</td><td class="num">1,033円</td><td class="num">10月10日</td></tr>
+    <tr><td>岡山県</td><td class="num">1,104円</td><td class="num">1,047円</td><td class="num">10月2日</td></tr>
+    <tr><td>広島県</td><td class="num">1,141円</td><td class="num">1,085円</td><td class="num">10月11日</td></tr>
+    <tr><td>山口県</td><td class="num">1,101円</td><td class="num">1,043円</td><td class="num">10月8日</td></tr>
+    <tr><td>徳島県</td><td class="num">1,103円</td><td class="num">1,046円</td><td class="num">11月1日</td></tr>
+    <tr><td>香川県</td><td class="num">1,092円</td><td class="num">1,036円</td><td class="num">10月1日</td></tr>
+    <tr><td>愛媛県</td><td class="num">1,093円</td><td class="num">1,033円</td><td class="num">11月1日</td></tr>
+    <tr><td>高知県</td><td class="num">1,086円</td><td class="num">1,023円</td><td class="num">10月29日</td></tr>
+    <tr><td>福岡県</td><td class="num">1,114円</td><td class="num">1,057円</td><td class="num">10月4日</td></tr>
+    <tr><td>佐賀県</td><td class="num">1,095円</td><td class="num">1,030円</td><td class="num">11月15日</td></tr>
+    <tr><td>長崎県</td><td class="num">1,087円</td><td class="num">1,031円</td><td class="num">11月2日</td></tr>
+    <tr><td>熊本県</td><td class="num">1,092円</td><td class="num">1,034円</td><td class="num">12月1日</td></tr>
+    <tr><td>大分県</td><td class="num">1,096円</td><td class="num">1,035円</td><td class="num">11月1日</td></tr>
+    <tr><td>宮崎県</td><td class="num">1,085円</td><td class="num">1,023円</td><td class="num">10月24日</td></tr>
+    <tr><td>鹿児島県</td><td class="num">1,090円</td><td class="num">1,026円</td><td class="num">10月25日</td></tr>
+    <tr><td>沖縄県</td><td class="num">1,086円</td><td class="num">1,023円</td><td class="num">12月2日</td></tr>
+  </tbody>
+</table></div>
+<p class="note">全国加重平均は1,177円（改定前1,121円）。出典：厚生労働省「令和8年度 地域別最低賃金 全国一覧」、「最低賃金額以上かどうかを確認する方法」、「最低賃金の対象となる賃金」。</p>
+
+<h2>最低賃金を下回っていたら</h2>
+<ul>
+  <li>まず、給与明細・雇用契約書で、時給・所定労働時間・手当の内訳を確かめます。</li>
+  <li>最低賃金より低い額で合意していても、その部分は無効で、最低賃金の額で約束したことになります。差額は、さかのぼって請求できる場合があります。</li>
+  <li>相談先：勤務先の都道府県労働局、最寄りの労働基準監督署、総合労働相談コーナー。</li>
+  <li>働いた時間の記録があると、相談のときに説明しやすくなります。</li>
+</ul>
+
+<aside class="app"><b>従業員の味方（勤怠管理）</b><span>職場の時計を撮るだけで出退勤を記録。残業・深夜・休日の時間を自動で集計し、CSVで書き出せます。</span><span class="note">無料（広告あり）。記録はスマホの中だけに保存されます。</span><div class="stores"><a href="https://apps.apple.com/jp/app/id6806583647" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.mikata.attendanceapp&referrer=utm_source%3Dwebsite%26utm_medium%3Dsaichin" rel="noopener">Google Play</a></div></aside>
+
+<h2>よくある質問</h2>
+<details><summary>試用期間中や研修中は、最低賃金より低くてもよいのですか？</summary><p>原則として、試用期間中も最低賃金が適用されます。都道府県労働局長の許可を受けた場合に限って、減額できる特例があります。</p></details>
+<details><summary>月給制だと、最低賃金は関係ないのですか？</summary><p>関係あります。月給を1か月の平均の所定労働時間で割って時給に直し、最低賃金と比べます。最低賃金が上がった月から、月給のままでも下回ることがあるので、発効日のあとの給与明細を確かめましょう。</p></details>
+<details><summary>どの都道府県の最低賃金が使われますか？</summary><p>働いている事業所がある都道府県の額です。派遣の場合は、派遣先の事業所がある都道府県の額です。</p></details>
+
+<script>
+(() => {
+  const RATES = [
+  ['北海道', 1131, 1075, '2026-10-01'],
+  ['青森県', 1090, 1029, '2026-10-29'],
+  ['岩手県', 1090, 1031, '2026-12-01'],
+  ['宮城県', 1098, 1038, '2026-10-01'],
+  ['秋田県', 1090, 1031, '2026-10-14'],
+  ['山形県', 1092, 1032, '2026-10-30'],
+  ['福島県', 1094, 1033, '2026-10-16'],
+  ['茨城県', 1136, 1074, '2026-10-18'],
+  ['栃木県', 1125, 1068, '2026-10-01'],
+  ['群馬県', 1120, 1063, '2026-10-03'],
+  ['埼玉県', 1196, 1141, '2026-10-01'],
+  ['千葉県', 1195, 1140, '2026-10-01'],
+  ['東京都', 1280, 1226, '2026-10-01'],
+  ['神奈川県', 1279, 1225, '2026-10-01'],
+  ['新潟県', 1108, 1050, '2026-10-01'],
+  ['富山県', 1119, 1062, '2026-10-01'],
+  ['石川県', 1113, 1054, '2026-10-03'],
+  ['福井県', 1112, 1053, '2026-10-04'],
+  ['山梨県', 1113, 1052, '2026-11-01'],
+  ['長野県', 1117, 1061, '2026-10-02'],
+  ['岐阜県', 1121, 1065, '2026-10-01'],
+  ['静岡県', 1154, 1097, '2026-10-15'],
+  ['愛知県', 1195, 1140, '2026-10-01'],
+  ['三重県', 1143, 1087, '2026-10-01'],
+  ['滋賀県', 1136, 1080, '2026-10-03'],
+  ['京都府', 1180, 1122, '2026-11-16'],
+  ['大阪府', 1231, 1177, '2026-10-01'],
+  ['兵庫県', 1172, 1116, '2026-10-01'],
+  ['奈良県', 1107, 1051, '2026-10-04'],
+  ['和歌山県', 1101, 1045, '2026-10-03'],
+  ['鳥取県', 1090, 1030, '2026-10-03'],
+  ['島根県', 1092, 1033, '2026-10-10'],
+  ['岡山県', 1104, 1047, '2026-10-02'],
+  ['広島県', 1141, 1085, '2026-10-11'],
+  ['山口県', 1101, 1043, '2026-10-08'],
+  ['徳島県', 1103, 1046, '2026-11-01'],
+  ['香川県', 1092, 1036, '2026-10-01'],
+  ['愛媛県', 1093, 1033, '2026-11-01'],
+  ['高知県', 1086, 1023, '2026-10-29'],
+  ['福岡県', 1114, 1057, '2026-10-04'],
+  ['佐賀県', 1095, 1030, '2026-11-15'],
+  ['長崎県', 1087, 1031, '2026-11-02'],
+  ['熊本県', 1092, 1034, '2026-12-01'],
+  ['大分県', 1096, 1035, '2026-11-01'],
+  ['宮崎県', 1085, 1023, '2026-10-24'],
+  ['鹿児島県', 1090, 1026, '2026-10-25'],
+  ['沖縄県', 1086, 1023, '2026-12-02']
+  ];
+  const $ = (id) => document.getElementById(id);
+  const num = (id) => { const v = Number(String($(id).value).replace(/[,，円\s]/g, '')); return Number.isFinite(v) && v > 0 ? v : 0; };
+  const yen = (v) => `${Math.floor(v).toLocaleString('ja-JP')}円`;
+  const pad = (n) => String(n).padStart(2, '0');
+  const t = new Date(); $('day').value = `${t.getFullYear()}-${pad(t.getMonth() + 1)}-${pad(t.getDate())}`;
+  $('type').addEventListener('change', () => { const v = $('type').value; $('hourly').hidden = v !== 'h'; $('daily').hidden = v !== 'd'; $('monthly').hidden = v !== 'm'; });
+  $('calc').addEventListener('click', () => {
+    const out = $('out');
+    const [name, now, before, from] = RATES[Number($('pref').value)];
+    const day = $('day').value || from;
+    const min = day >= from ? now : before;
+    const md = `${Number(from.slice(5, 7))}月${Number(from.slice(8))}日`;
+    const which = day >= from ? `${md}からの改定額` : `改定前の額。${md}から${now.toLocaleString('ja-JP')}円`;
+    let rate = 0, how = '', hours = 0;
+    const type = $('type').value;
+    if (type === 'h') { rate = num('wage'); how = '時給'; }
+    else if (type === 'd') {
+      const h = num('dhours'); if (!h) { out.innerHTML = '<p class="warn">1日の所定労働時間を入れてください。</p>'; return; }
+      rate = num('dpay') / h; how = `日給 ${yen(num('dpay'))} ÷ ${h}時間`;
+    } else {
+      hours = num('hours'); let note = '';
+      if (!hours) { const hol = num('holidays'); const d = num('mdaily'); hours = (365 - hol) * d / 12; note = `（年間休日${hol}日・1日${d}時間から計算）`; }
+      if (!hours) { out.innerHTML = '<p class="warn">所定労働時間を入れてください。</p>'; return; }
+      const base = Math.max(num('mpay') - num('mex'), 0);
+      rate = base / hours; how = `(${yen(num('mpay'))} − ${yen(num('mex'))}) ÷ ${hours.toFixed(1)}時間 ${note}`;
+    }
+    if (!rate) { out.innerHTML = '<p class="warn">給料を入れてください。</p>'; return; }
+    const diff = min - rate;
+    const head = `<p>${name}の最低賃金 <b>${min.toLocaleString('ja-JP')}円</b>（${which}）</p><p>あなたの時給に直した額 <span class="big">${yen(rate)}</span></p><p class="note">${how}</p>`;
+    const res = diff > 0.5
+      ? `<p class="warn">最低賃金を <b>1時間あたり約${Math.ceil(diff).toLocaleString('ja-JP')}円</b> 下回っている可能性があります${hours ? `（1か月で約${Math.ceil(diff * hours).toLocaleString('ja-JP')}円）` : ''}。手当の内訳や所定労働時間を明細・契約書で確かめて、迷ったら労働基準監督署・総合労働相談コーナーに相談してください。</p>`
+      : `<p>最低賃金を下回ってはいません（差は1時間あたり${Math.floor(-diff).toLocaleString('ja-JP')}円）。</p>`;
+    out.innerHTML = head + res;
+  });
+})();
+</script>
+
+<p class="note">最終更新：2026年11月29日。内容は法律の一般的な説明で、個別の判断ではありません。くわしくは労働基準監督署・総合労働相談コーナー・弁護士などにご相談ください。</p>
+</div></main>
+<footer><div class="wrap">© 従業員の味方　<a href="../">トップ</a>　<a href="../yukyu/">有給の日数計算</a>　<a href="../zangyo/">残業代の計算</a>　<a href="../saichin/">最低賃金チェック</a>　<a href="../kojo/">控除の見方</a>　<a href="../pawahara/">パワハラの記録</a>　<a href="../renraku/">時間外の連絡</a></div></footer>
+</body>
+</html>
